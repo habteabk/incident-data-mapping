@@ -1,6 +1,6 @@
 # incident-data-mapping
 
-Web map designed for incident data mapping
+Web map designed for stop and search incident data mapping
 
 Created by Habteab Kidane
 
